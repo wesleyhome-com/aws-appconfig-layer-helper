@@ -4,7 +4,7 @@ plugins {
     `maven-publish`
     signing
     id("io.github.gradle-nexus.publish-plugin") version "2.0.0"
-    id("net.researchgate.release") version "3.0.2"
+    id("net.researchgate.release") version "4.0.0"
     id("org.openapi.generator") version "7.7.0"
 }
 
